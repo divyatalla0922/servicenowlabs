@@ -56,6 +56,11 @@ button:hover { background-color: #388e3c; }
   color: #9e9e9e;
   font-size: 0.9em;
 }
+.note-buttons {
+  display: flex;
+  gap:10px;
+  margin-top: 10px;
+}
 
 .error {
   color: red;
@@ -73,4 +78,5 @@ header {
 
 #note-form {
   padding: 20px;
+
 }
