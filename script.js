@@ -2,7 +2,7 @@ const PASSWORD = "MySecurePass123"; // 🔑 Change this later!
 let notes = [];
 
 // ---------- LOGIN ----------
-function unlock() {
+function Login() {
   const input = document.getElementById("password").value;
   if (input === PASSWORD) {
     document.getElementById("login-screen").classList.add("hidden");
@@ -86,4 +86,5 @@ document.getElementById("search").addEventListener("input", e => {
       n.tags.toLowerCase().includes(term)
   );
   renderNotes(filtered);
+
 });
