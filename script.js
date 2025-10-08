@@ -67,7 +67,18 @@ function renderNotes(filtered = notes) {
     hljs.highlightAll();
   });
 }
+// ---------- EDIT ----------
 
+function editNote(id) {
+  const note = notes.find(n => n.id === id);
+  if (!note) return;
+  document.getElementById("title").value = note.title;
+  document.getElementById("tags").value = note.tags;
+  document.getElementById("content").value = note.content;
+  document.querySelector("#note-form button").innerText = "✅ Update Note";
+  editingId = id;
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
 // ---------- DELETE ----------
 function deleteNote(id) {
   if (!confirm("Delete this note?")) return;
@@ -88,5 +99,6 @@ document.getElementById("search").addEventListener("input", e => {
   renderNotes(filtered);
 
 });
+
 
 
