@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Secure Notes</title>
+  <title>Divya's ServiceNow Notes</title>
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
@@ -13,20 +13,20 @@
   <div id="login-screen" class="center">
     <h2>🔒 Enter Password</h2>
     <input type="password" id="password" placeholder="Password">
-    <button onclick="unlock()">Unlock</button>
+    <button onclick="Login()">Unlock</button>
     <p id="login-error" class="error"></p>
   </div>
 
   <div id="app" class="hidden">
     <header>
-      <h1>🗒️ My Secure Notes</h1>
+      <h1>🗒️ Divya's ServiceNow Notes</h1>
       <input type="text" id="search" placeholder="Search notes...">
     </header>
 
     <div id="note-form">
       <input type="text" id="title" placeholder="Note title">
       <input type="text" id="tags" placeholder="Tags (comma separated)">
-      <textarea id="content" placeholder="Write your note or code snippet here..."></textarea>
+      <textarea id="content" placeholder="Write your notes or code snippet here..."></textarea>
       <button onclick="saveNote()">💾 Save Note</button>
     </div>
 
@@ -36,4 +36,5 @@
 
   <script src="script.js"></script>
 </body>
+
 </html>
