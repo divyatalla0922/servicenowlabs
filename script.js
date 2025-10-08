@@ -1,4 +1,4 @@
-const PASSWORD = "Divya123"; // 🔑 Change this later!
+const PASSWORD = "MySecurePass123"; // 🔑 Change this later!
 let notes = [];
 
 // ---------- LOGIN ----------
@@ -88,4 +88,5 @@ document.getElementById("search").addEventListener("input", e => {
   renderNotes(filtered);
 
 });
+
 
